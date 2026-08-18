@@ -322,3 +322,22 @@ He called his mature outlook **tragic optimism**: no denial of pain, guilt, or d
 **Something to sit with:** Frankl would ask not "what do I want from life?" but "what is life currently asking of me?" What's your honest answer today?
 
 *Next time: existentialism fully enters the clinic — Irvin Yalom and the four "givens" every human must face: death, freedom, isolation, and meaninglessness.*
+
+---
+
+## Lesson 20 — 2026-08-18 — Irvin Yalom: Existential Psychotherapy and the Four Givens
+
+Frankl brought meaning into the clinic; today's thinker built the whole clinic on existentialist ground. Irvin Yalom, an American psychiatrist at Stanford (born 1931), spent his career arguing that much of what shows up in therapy — anxiety, compulsion, drift — isn't only about childhood or brain chemistry. Some of it comes from being the kind of creature this course has been describing all along: free, mortal, and unguaranteed any meaning. His landmark book *Existential Psychotherapy* (1980) organized this into four **givens of existence** — four facts every human must face, each capable of producing deep anxiety, each impossible to fully solve.
+
+The first given is **death**. Yalom takes Heidegger's being-toward-death (Lessons 5 and 17) and makes it clinical: much everyday anxiety, he argues, is death-anxiety wearing a disguise — workaholism, obsession with legacy, even hypochondria can be ways of not looking at the one certainty. Like Heidegger and Tolstoy, he also sees the flip side: honestly confronting death can wake people up. He noticed that patients with terminal illness often started living more truthfully — canceling obligations that were never theirs, saying what they meant. "Though the physicality of death destroys us," he wrote, "the idea of death saves us."
+
+The second is **freedom** — Sartre's radical freedom (Lesson 7), experienced as a problem. If I am the author of my life, then I am responsible for it, and Yalom watched patients perform every evasion this course has catalogued: blaming parents, partners, circumstances; waiting for rescue; calling their choices "just how I am" (hello, bad faith). Therapy, for him, often means gently returning authorship to the patient.
+
+The third is **existential isolation**. Not loneliness, and not lack of intimacy — but the unbridgeable gap between any two consciousnesses. You were born into your experience and will die inside it; no one can fully join you there. Echoes of the Other and the Look (Lesson 9), but Yalom's tone is warmer: real love, he says, is two separate beings facing that gap honestly, relating without trying to dissolve into each other or use each other as a shield.
+
+The fourth is **meaninglessness** — the absurd (Lesson 10) as a presenting complaint. Yalom's advice is almost Camus with a prescription pad: meaning can't be found by hunting it directly; it arrives as a by-product of engagement — in work, love, creation. Throw yourself in, and the question quiets.
+
+**Something to sit with:** which of the four givens — death, freedom, isolation, meaninglessness — do you spend the most energy not thinking about?
+
+*Next time: back to the source everyone borrowed from — Franz Kafka, and what it feels like when the world stops making sense.*
+
